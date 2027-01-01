@@ -2,6 +2,16 @@
 
 A VS Code extension that keeps your project's shell commands in the Explorer sidebar. You save a command once, and after that it's one click to run.
 
+<img src="docs/taskbench-view.png" width="400" alt="The Taskbench view listing five tasks. dev is marked as a background task and is running, and build, test and lint show when they last ran.">
+
+## Installing it
+
+Get it from the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=mahfujm.taskbench), or install it from a terminal:
+
+```bash
+code --install-extension mahfujm.taskbench
+```
+
 ## Using it
 
 Open the Taskbench view in the Explorer sidebar. Click `+` (or run `Taskbench: New Task` from the Command Palette) and give the task a label and a command. The working directory and the "Background task" checkbox are optional. To run a task, press its play button or double-click the row.
@@ -57,3 +67,5 @@ All three are also buttons in the view's title bar.
 It needs VS Code 1.75 or newer and has no npm dependencies. Open this folder in VS Code and press F5. That opens a second VS Code window with Taskbench loaded.
 
 Changes are listed in [CHANGELOG.md](CHANGELOG.md). It's MIT licensed.
+
+Built by [Mahfuj Mustafa](https://mahfujmustafa.dev). If something breaks or feels off, [open an issue](https://github.com/stafawashere/taskbench-extension/issues).
